@@ -1,0 +1,18 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Generated index files (large, rebuilt from corpus)
+index/
+
+# Submissions
+submission*.csv
+
+# macOS
+.DS_Store
