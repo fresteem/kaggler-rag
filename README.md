@@ -18,7 +18,7 @@ dou_articles.jsonl
 
 test_questions.jsonl
         ↓
-  query_expander       ← Gemini розширює запит (слленг, сурчик, CamelCase)
+  query_expander       ← Gemini розширює запит (слленг, суржик, CamelCase)
         ↓
   BM25 search  +  dense search   (top-50 кожен)
         ↓
